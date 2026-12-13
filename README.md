@@ -2,7 +2,7 @@
 
 Outil web qui transforme un **fichier des écritures comptables (FEC)** ou une balance générale en **valorisation par DCF**, en reprenant les étapes d'une due diligence financière (Transaction Services).
 
-**Démo en ligne :** https://alexandrencls.github.io/fec-dcf/
+**Démo en ligne :** [https://alexandrencls.github.io/fec-dcf/](https://aann999.github.io/Projet-DCF-automatis-/)
 
 ## Ce que fait l'outil
 
